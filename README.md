@@ -2,17 +2,17 @@
     <!-- https://github.com/kyechan99/capsule-render -->
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&&section=header&text=CHIPINTELLI&fontSize=90&fontAlign=50&fontAlignY=30&desc=AI%20Brightens%20Life&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" alt="CHIPINTELLI" title="CHIPINTELLI"/>
 </p>
-<p align="center">
-    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
-    <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&width=435&center=true&lines=Welcome+to+Chipintelli+GitHub+page;%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E5%90%AF%E8%8B%B1%E6%B3%B0%E4%BC%A6GitHub%E4%B8%BB%E9%A1%B5&family=SimHei" alt="Typing SVG" />
-    </a>
-</p>
-<img src="https://document.chipintelli.com/en/img/%E5%90%AF%E8%8B%B1%E6%B3%B0%E4%BC%A6%E4%BB%8B%E7%BB%8D-1.png" alt="%E5%90%AF%E8%8B%B1%E6%B3%B0%E4%BC%A6%E4%BB%8B%E7%BB%8D">
-<p align="center">
-    <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-    <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Chipintelli-tech&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph" alt="Activity Graph" title="Activity Graph" />
-</p>
+<h3 align="center">CHIP ROADMAP</h3>
+
+<p align="center"><i>We have undergone three major iterations and four minor iterations in the past 9 years.</i></p>
+
+| **2017** | **2018** | **2019** | **2020** | **2021** | **2022** | **2023** | **2024** | **2025** | **2026** |
+| :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
+| <img src="https://www.chipintelli.com/storage/20230710/64ab653ddb338.png" width="56" alt="CI1006"> | <img src="https://www.chipintelli.com/storage/20230710/64ab64ffc4613.png" width="56" alt="CI1002"> | <img src="https://www.chipintelli.com/storage/20230710/64ab6669b43e5.png" width="56" alt="CI1102"><br><img src="https://www.chipintelli.com/storage/20230710/64ab6669b6fba.png" width="56" alt="CI1103"> | <img src="https://www.chipintelli.com/storage/20230710/64ab6690e7018.png" width="56" alt="CI1122"> | <img src="https://www.chipintelli.com/storage/20230710/64ab669f6c57a.png" width="56" alt="CI1301"><br><img src="https://www.chipintelli.com/storage/20230710/64ab669f765f8.png" width="56" alt="CI1302"><br><img src="https://www.chipintelli.com/storage/20230710/64ab669f783b3.png" width="56" alt="CI1303"><br><img src="https://www.chipintelli.com/storage/20230710/64ab669f7b238.png" width="56" alt="CI1306"> | <img src="https://www.chipintelli.com/storage/20230710/64ab66c13ea6c.png" width="56" alt="CI1311"><br><img src="https://www.chipintelli.com/storage/20230710/64ab66cb6bcb0.png" width="56" alt="CI1312"><br><img src="https://www.chipintelli.com/storage/20230710/64ab66cb6e553.png" width="56" alt="CI2305"><br><img src="https://www.chipintelli.com/storage/20230710/64ab66cb70276.png" width="56" alt="CI2306"> | <img src="https://www.chipintelli.com/storage/20230710/64ab66d6ee3f2.png" width="56" alt="CI2311"><br><img src="https://www.chipintelli.com/storage/20230710/64ab66d6f0f9a.png" width="56" alt="CI2312"> | <img src="https://www.chipintelli.com/storage/20250214/67aead3812c8f.png" width="56" alt="CI1308X"><br><img src="https://www.chipintelli.com/storage/20250214/67aead2d6f3c4.png" width="56" alt="CI1316X"><br><img src="https://www.chipintelli.com/storage/20250214/67aead2d7042e.png" width="56" alt="CI1324X"><br><img src="https://www.chipintelli.com/storage/20250214/67aead2d7164c.png" width="56" alt="CI1332X"><br><img src="https://www.chipintelli.com/storage/20250214/67aead2d725ef.png" width="56" alt="CI2316X"> | <img src="https://www.chipintelli.com/storage/20250808/689562fda769e.png" width="56" alt="CI1308X"><br><img src="https://www.chipintelli.com/storage/20250808/68956303d5d5d.png" width="56" alt="CI1316X"><br><img src="https://www.chipintelli.com/storage/20250808/6895630ae9537.png" width="56" alt="CI1324X"><br><img src="https://www.chipintelli.com/storage/20250808/689563119b7ba.png" width="56" alt="CI1332X"><br><img src="https://www.chipintelli.com/storage/20250808/68956317be925.png" width="56" alt="CI2316X"><br><img src="https://www.chipintelli.com/storage/20250808/6895631c60925.png" width="56" alt="CI2324X"> | <img src="https://www.chipintelli.com/storage/20260921/6ab0a1823122f.png" width="56" alt="CI1402"><br><img src="https://www.chipintelli.com/storage/20260921/6ab0a1a1bb67a.png" width="56" alt="CI1412"><br><img src="https://www.chipintelli.com/storage/20260921/6ab0a1afcc817.png" width="56" alt="CI3422"> |
+| <sub>CI1006</sub> | <sub>CI1002</sub> | <sub>CI1102<br>CI1103</sub> | <sub>CI1122</sub> | <sub>CI1301<br>CI1302<br>CI1303<br>CI1306</sub> | <sub>CI1311<br>CI1312<br>CI2305<br>CI2306</sub> | <sub>CI2311<br>CI2312</sub> | <sub>CI1308X<br>CI1316X<br>CI1324X<br>CI1332X<br>CI2316X</sub> | <sub>CI1308X<br>CI1316X<br>CI1324X<br>CI1332X<br>CI2316X<br>CI2324X</sub> | <sub>CI1402<br>CI1412<br>CI3422</sub> |
+
+<p align="center"><sub>Official Website · <a href="https://www.chipintelli.com/en/">chipintelli.com</a></sub></p>
+
 <p align="center">
     <!-- https://github.com/kyechan99/capsule-render -->
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&&section=footer&text=↓&fontSize=90&fontAlign=50&fontAlignY=70&desc=Explore%20Our%20Repositories&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" alt="↓" title="↓"/>
